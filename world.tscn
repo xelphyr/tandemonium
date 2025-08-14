@@ -1,0 +1,274 @@
+[gd_scene load_steps=6 format=3 uid="uid://1wramei48i7l"]
+
+[ext_resource type="PackedScene" uid="uid://dqhx6jiyfbg8u" path="res://player.tscn" id="1_f3sb7"]
+[ext_resource type="PackedScene" uid="uid://bfuvgcs7s512c" path="res://platforms/dirt_platform.tscn" id="2_fj7yv"]
+[ext_resource type="PackedScene" uid="uid://bs1aovgvkinxf" path="res://platforms/water.tscn" id="3_tlwt5"]
+[ext_resource type="PackedScene" uid="uid://crds7uemimmil" path="res://platforms/metal_platform.tscn" id="4_aqk2v"]
+[ext_resource type="PackedScene" uid="uid://bne1h2nksolad" path="res://MainUI.tscn" id="5_036b0"]
+
+[node name="World" type="Node2D"]
+position = Vector2(2, -120)
+scale = Vector2(1.01028, 1)
+metadata/_edit_horizontal_guides_ = [-567.0]
+
+[node name="Player" parent="." groups=["player"] instance=ExtResource("1_f3sb7")]
+position = Vector2(0.989824, -5)
+
+[node name="NormalPlatform2" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(691.887, -1465)
+scale = Vector2(8.95819, 1.18903)
+
+[node name="NormalPlatform28" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(831.453, -1232)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform29" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(569.149, -1104)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform30" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(834.422, -952)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform31" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(691.887, -866)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform32" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(829.473, -614)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform33" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(579.047, -366)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform34" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(697.826, 149)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform35" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(830.463, 428)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform36" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(631.508, 656)
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform37" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(828.483, 656)
+rotation = 1.57079
+scale = Vector2(1.5147, 1.18903)
+
+[node name="NormalPlatform18" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(498.872, -1400)
+scale = Vector2(1.11878, 1.18903)
+
+[node name="NormalPlatform19" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(528.566, -347)
+rotation = 1.57079
+scale = Vector2(34.0998, 1.18903)
+
+[node name="NormalPlatform21" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(743.358, 707)
+scale = Vector2(7.09733, 1.18903)
+
+[node name="NormalPlatform23" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(1038.33, 700)
+scale = Vector2(1.0792, 1.18903)
+
+[node name="NormalPlatform24" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(1265.99, 702)
+scale = Vector2(1.0792, 1.18903)
+
+[node name="NormalPlatform25" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(1448.11, 701)
+scale = Vector2(1.0792, 1.18903)
+
+[node name="NormalPlatform26" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(1641.13, 765)
+scale = Vector2(-1.88155, 17.3278)
+
+[node name="NormalPlatform27" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(1751.99, 646)
+scale = Vector2(-1.88155, 17.3278)
+
+[node name="NormalPlatform22" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(1307.56, 576)
+scale = Vector2(13.8677, 1.18903)
+
+[node name="NormalPlatform20" parent="." groups=["Hard"] instance=ExtResource("4_aqk2v")]
+position = Vector2(878.964, -445)
+rotation = 1.57079
+scale = Vector2(33.0307, 1.18903)
+
+[node name="NormalPlatform" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-1.97965, 41)
+scale = Vector2(3.83139, 4.40721)
+
+[node name="DangerousPlatform2" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(-210.69, -247)
+rotation = 3.14159
+scale = Vector2(2.38971, -2.36082)
+
+[node name="DangerousPlatform3" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(583.007, -376)
+rotation = 3.14159
+scale = Vector2(1.61082, 1.13972)
+
+[node name="DangerousPlatform7" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(583.007, -376)
+rotation = 3.14159
+scale = Vector2(1.61082, 1.13972)
+
+[node name="DangerousPlatform9" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(630.518, 135)
+rotation = 1.57079
+scale = Vector2(16.6562, 1.13972)
+
+[node name="DangerousPlatform8" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(276.161, -400)
+rotation = 3.14159
+scale = Vector2(4.26355, 1.13972)
+
+[node name="DangerousPlatform6" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(1273.9, 776)
+rotation = 3.14159
+scale = Vector2(10.0584, 17.7512)
+
+[node name="DangerousPlatform4" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(409.785, -838)
+rotation = 4.71238
+scale = Vector2(17.0124, 1.13972)
+
+[node name="DangerousPlatform5" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(381.081, -1367)
+rotation = 6.28318
+scale = Vector2(0.937784, 1.13972)
+
+[node name="NormalPlatform4" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-224.69, -206)
+scale = Vector2(7.2415, 10.9844)
+
+[node name="NormalPlatform8" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-90.6902, -309)
+scale = Vector2(0.581448, 4.70205)
+
+[node name="NormalPlatform10" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(142, -400)
+scale = Vector2(0.581448, 4.70205)
+
+[node name="NormalPlatform11" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(116.799, -494)
+scale = Vector2(5.18359, 4.70205)
+
+[node name="NormalPlatform5" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(192, -350)
+scale = Vector2(7.2415, 10.9844)
+
+[node name="NormalPlatform6" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-189.056, -469)
+scale = Vector2(7.2415, 10.9844)
+
+[node name="NormalPlatform12" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-3.95928, -745)
+scale = Vector2(10.4485, 10.9844)
+
+[node name="NormalPlatform14" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-210.832, -944)
+scale = Vector2(6.47128, 10.9844)
+
+[node name="NormalPlatform16" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-0.989832, -1528)
+scale = Vector2(15.3797, 10.9844)
+
+[node name="NormalPlatform13" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(296.946, -1031)
+rotation = 1.57079
+scale = Vector2(10.4485, 10.9844)
+
+[node name="NormalPlatform15" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(351.386, -1351)
+scale = Vector2(1.14421, 3.3044)
+
+[node name="NormalPlatform3" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(449.378, -666)
+rotation = 1.57079
+scale = Vector2(23.973, 8.66047)
+
+[node name="NormalPlatform17" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(449.378, -2201)
+rotation = 1.57079
+scale = Vector2(23.973, 8.66047)
+
+[node name="NormalPlatform7" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-444, -1330)
+rotation = 1.57079
+scale = Vector2(45.5115, 8.66047)
+
+[node name="NormalPlatform9" parent="." instance=ExtResource("2_fj7yv")]
+position = Vector2(-256.365, -34)
+
+[node name="DangerousPlatform" parent="." instance=ExtResource("3_tlwt5")]
+position = Vector2(-1.97965, 248)
+rotation = 3.14159
+scale = Vector2(15.2846, -48.9867)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Control" parent="CanvasLayer" instance=ExtResource("5_036b0")]
+
+[node name="Label" type="Label" parent="."]
+offset_left = -348.418
+offset_top = -114.0
+offset_right = -116.418
+offset_bottom = -91.0
+text = "A and D to move left and right."
+
+[node name="Label2" type="Label" parent="."]
+offset_left = -351.388
+offset_top = -72.0
+offset_right = -119.388
+offset_bottom = -49.0
+text = "Space to fly."
+
+[node name="Label3" type="Label" parent="."]
+offset_left = 120.759
+offset_top = -104.0
+offset_right = 352.759
+offset_bottom = -55.0
+text = "Watch out for the water - 
+you have exposed wires."
+
+[node name="Label7" type="Label" parent="."]
+offset_left = 73.247
+offset_top = -653.0
+offset_right = 329.247
+offset_bottom = -604.0
+text = "Spam space to move horizontally
+more efficiently."
+
+[node name="Label6" type="Label" parent="."]
+offset_left = 347.428
+offset_top = -1330.0
+offset_right = 405.428
+offset_bottom = -1281.0
+theme_override_font_sizes/font_size = 7
+text = "...you should've
+expected this"
+
+[node name="Label4" type="Label" parent="."]
+offset_left = 575.088
+offset_top = -1427.0
+offset_right = 838.088
+offset_bottom = -1326.0
+text = "Metal is hard.
+Maybe don't fly into it too quickly.
+
+...or fall onto it."
+
+[node name="Label5" type="Label" parent="."]
+offset_left = 1605.5
+offset_top = 587.0
+offset_right = 1677.5
+offset_bottom = 614.0
+text = "You Win!"

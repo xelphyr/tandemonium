@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://crds7uemimmil"]
+
+[ext_resource type="Texture2D" uid="uid://ct0h5v8kqceqj" path="res://images/lightbrick.png" id="1_o00vx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s8bxr"]
+size = Vector2(62, 8)
+
+[node name="MetalPlatform" type="StaticBody2D"]
+scale = Vector2(1, 1.18903)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_s8bxr")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." groups=["Hard"]]
+modulate = Color(0.28, 0.27076, 0.2548, 1)
+position = Vector2(-2.27374e-13, 5.36442e-07)
+scale = Vector2(0.096875, 0.013141)
+texture = ExtResource("1_o00vx")

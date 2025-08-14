@@ -1,0 +1,49 @@
+[gd_scene load_steps=5 format=3 uid="uid://bne1h2nksolad"]
+
+[ext_resource type="Script" uid="uid://bposf5m6yvwnt" path="res://HealthBar.gd" id="1_vfs0v"]
+[ext_resource type="Texture2D" uid="uid://dcx5x0tsf15ve" path="res://images/Bolts.png" id="2_skpw3"]
+[ext_resource type="Texture2D" uid="uid://c27yeg1x0tqor" path="res://images/NoBolts.png" id="3_j4ict"]
+[ext_resource type="Script" uid="uid://bi1favsjq6jl0" path="res://FuelScript.gd" id="4_j4ict"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Health" type="HBoxContainer" parent="."]
+layout_mode = 1
+offset_right = 640.0
+offset_bottom = 640.0
+scale = Vector2(0.1, 0.1)
+script = ExtResource("1_vfs0v")
+full_heart = ExtResource("2_skpw3")
+empty_heart = ExtResource("3_j4ict")
+
+[node name="Panel" type="Panel" parent="." node_paths=PackedStringArray("bar")]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.561
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -72.0
+offset_right = -30.272
+offset_bottom = -18.0
+grow_vertical = 0
+script = ExtResource("4_j4ict")
+bar = NodePath("Panel")
+
+[node name="Panel" type="Panel" parent="Panel"]
+modulate = Color(0.4965, 1, 0.47, 1)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 12.0
+offset_right = -10.485
+offset_bottom = -9.0
+grow_vertical = 0

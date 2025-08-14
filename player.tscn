@@ -1,0 +1,98 @@
+[gd_scene load_steps=4 format=3 uid="uid://dqhx6jiyfbg8u"]
+
+[ext_resource type="Script" uid="uid://d2yvdsr1fca10" path="res://scripts/player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://ct0h5v8kqceqj" path="res://images/lightbrick.png" id="2_onrkg"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_onrkg"]
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_onrkg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_onrkg")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Sprite2D8" type="Sprite2D" parent="."]
+modulate = Color(0.626181, 0.266647, 0.246453, 1)
+position = Vector2(-8.5, 6)
+scale = Vector2(0.0015625, 0.028125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D9" type="Sprite2D" parent="."]
+modulate = Color(0.0340388, 0.0251343, 0.00340439, 1)
+position = Vector2(-6, 5)
+scale = Vector2(0.0015625, 0.028125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D10" type="Sprite2D" parent="."]
+modulate = Color(0.27662, 0.382907, 0.649332, 1)
+position = Vector2(-4, 7)
+scale = Vector2(0.0015625, 0.028125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D11" type="Sprite2D" parent="."]
+modulate = Color(0.27662, 0.382907, 0.649332, 1)
+position = Vector2(-9.53674e-07, 6)
+scale = Vector2(0.0015625, 0.028125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D12" type="Sprite2D" parent="."]
+modulate = Color(0.0340388, 0.0251343, 0.00340439, 1)
+position = Vector2(3, 7)
+scale = Vector2(0.0015625, 0.028125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D13" type="Sprite2D" parent="."]
+modulate = Color(0.0340388, 0.0251343, 0.00340439, 1)
+position = Vector2(6, 4)
+scale = Vector2(0.0015625, 0.028125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D14" type="Sprite2D" parent="."]
+modulate = Color(0.255458, 0.450935, 0.255831, 1)
+position = Vector2(8, 6)
+scale = Vector2(0.0015625, 0.028125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0.37515, 0.41, 0.3485, 1)
+position = Vector2(1.04308e-06, -11)
+scale = Vector2(0.03125, 0.0125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D6" type="Sprite2D" parent="."]
+modulate = Color(0.17385, 0.19, 0.1615, 1)
+position = Vector2(-5.5, -10.5)
+scale = Vector2(0.0046875, 0.0078125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D7" type="Sprite2D" parent="."]
+modulate = Color(0.17385, 0.19, 0.1615, 1)
+position = Vector2(5.5, -10.5)
+scale = Vector2(0.0046875, 0.0078125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+modulate = Color(0.37515, 0.41, 0.3485, 1)
+position = Vector2(1.13687e-13, 3)
+scale = Vector2(0.03125, 0.028125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D4" type="Sprite2D" parent="."]
+modulate = Color(0.32025, 0.35, 0.2975, 1)
+position = Vector2(-12, 4.5)
+scale = Vector2(0.00625, 0.0328125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+modulate = Color(0.32025, 0.35, 0.2975, 1)
+position = Vector2(12, 4.5)
+scale = Vector2(0.00625, 0.0328125)
+texture = ExtResource("2_onrkg")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+modulate = Color(0.24705, 0.27, 0.2295, 1)
+position = Vector2(1.19209e-07, -6.5)
+scale = Vector2(0.028125, 0.0015625)
+texture = ExtResource("2_onrkg")
